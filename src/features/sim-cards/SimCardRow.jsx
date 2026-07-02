@@ -48,9 +48,16 @@ function SimCardRow({ card, index, isDownloading, onView, onEdit, onDelete, onDo
             <p className="text-gray-900 dark:text-white text-xs font-medium leading-tight truncate">
               {sc.employeeFullName || '—'}
             </p>
+
+              {sc.employeeDepartment && (
+                  <p className="text-[10px] text-gray-400 dark:text-slate-500 truncate">{sc.employeeDepartment}</p>
+              )}
             {sc.employeePosition && (
               <p className="text-[10px] text-gray-400 dark:text-slate-500 truncate">{sc.employeePosition}</p>
             )}
+
+
+
           </div>
         </div>
       </td>

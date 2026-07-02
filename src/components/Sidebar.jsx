@@ -125,7 +125,7 @@ const Sidebar = ({ isMobileOpen, setIsMobileOpen }) => {
                     textShadow: "0 0 8px rgba(0,223,243,0.3)",
                   }}
                 >
-                  {"SIM CARD SYSTEM".split("").map((char, i) => (
+                  {"MOBILE PHONE SYSTEM".split("").map((char, i) => (
                     <span key={i}>{char === " " ? "\u00A0" : char}</span>
                   ))}
                 </div>

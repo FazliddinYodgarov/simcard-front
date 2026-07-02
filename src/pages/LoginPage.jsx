@@ -199,7 +199,7 @@ const LoginPage = () => {
                   width: "180px",
                 }}
               >
-                {"SIM CARD SYSTEM".split("").map((char, i) => (
+                {"MOBILE PHONE SYSTEM".split("").map((char, i) => (
                   <span key={i}>{char === " " ? "\u00A0" : char}</span>
                 ))}
               </div>

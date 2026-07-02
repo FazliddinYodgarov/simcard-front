@@ -66,7 +66,7 @@ function SimCardTable({
             <th className={`text-left ${TH}`}>Tarif</th>
             <th className={`text-left ${TH}`}>Abonent to'lovi</th>
             <th className={`text-left ${TH}`}>Holat</th>
-            <th className={`text-left ${TH}`}>Fayl</th>
+            <th className={`text-left ${TH}`}>Asos xujjat</th>
             <th className={`text-right ${TH}`}>Amallar</th>
           </tr>
         </thead>

@@ -24,8 +24,8 @@ const toParams = (form) => {
   if (form.roamingInternet?.trim()) p.roamingInternet = form.roamingInternet.trim();
   if (form.subscriptionFee !== '' && form.subscriptionFee != null)
     p.subscriptionFee = form.subscriptionFee;
-  if (form.startDate)               p.startDate = form.startDate;
-  if (form.expirationDate)          p.expirationDate = form.expirationDate;
+  if (form.startDate)               p.startDate = form.startDate; // YYYY-MM-DD
+  if (form.expirationDate)          p.expirationDate = form.expirationDate; // YYYY-MM-DD
   if (form.description?.trim())      p.description = form.description.trim();
   return p;
 };
